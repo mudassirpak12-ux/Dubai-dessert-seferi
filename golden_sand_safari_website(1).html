@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Book an unforgettable Dubai desert safari with Golden Sand Safari. Enjoy dune bashing, camel rides, sunset views and BBQ dinner.">
+<title>Golden Sand Safari | Dubai Desert Safari</title>
+<style>
+:root{--gold:#e6a83b;--dark:#17130e;--cream:#fff8ec;--muted:#6e6253}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#241d15;background:#fff}
+header{position:absolute;top:0;left:0;width:100%;z-index:3;padding:20px 6%;display:flex;align-items:center;justify-content:space-between;color:#fff}
+.brand{font-weight:900;font-size:22px;letter-spacing:.5px}.brand span{color:var(--gold)}
+nav a{color:#fff;text-decoration:none;margin-left:22px;font-size:14px;font-weight:bold}
+.hero{min-height:690px;height:90vh;max-height:850px;background:linear-gradient(90deg,rgba(18,13,8,.78),rgba(18,13,8,.18)),url('https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=2000&q=85') center/cover;display:flex;align-items:center;padding:120px 8% 70px;color:#fff}
+.hero-content{max-width:650px}.eyebrow{color:#f5c56e;font-weight:bold;letter-spacing:3px;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.03;margin:18px 0}.hero p{font-size:18px;line-height:1.7;max-width:560px;color:#f4eadb}
+.btn{display:inline-block;background:var(--gold);color:#1d160c;padding:15px 24px;border-radius:5px;text-decoration:none;font-weight:800;margin:10px 10px 0 0;border:0;cursor:pointer}
+.btn.outline{background:transparent;border:1px solid #fff;color:#fff}
+section{padding:78px 7%}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.section-head .eyebrow{color:#b77b1e}.section-head h2{font-size:clamp(30px,4vw,44px);margin:12px 0}.section-head p{color:var(--muted);line-height:1.7}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-35px;position:relative;z-index:2;padding:0 7%}.feature{background:#fff;padding:25px 15px;text-align:center;box-shadow:0 8px 30px #00000012;border-radius:8px}.feature b{display:block;margin:8px 0}.feature span{font-size:28px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{border:1px solid #eee1ce;border-radius:10px;overflow:hidden;background:#fff}.card img{width:100%;height:220px;object-fit:cover}.card-body{padding:22px}.card h3{margin:0 0 10px;font-size:21px}.card p{color:var(--muted);line-height:1.6;min-height:48px}.price{font-size:24px;font-weight:900;color:#a96e12}.price small{font-size:13px;color:#82776b;font-weight:normal}
+.about{background:var(--cream);display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about img{width:100%;height:390px;object-fit:cover;border-radius:10px}.about h2{font-size:40px;margin:12px 0}.about p{color:var(--muted);line-height:1.8}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.gallery img{width:100%;height:220px;object-fit:cover;border-radius:8px}
+.contact{background:#21180e;color:#fff;text-align:center}.contact p{color:#e4d7c5;line-height:1.7}.contact h2{font-size:40px;margin:10px}
+footer{background:#120e09;color:#c8bba8;text-align:center;padding:22px;font-size:13px}
+.whatsapp{position:fixed;right:20px;bottom:20px;background:#20bd5a;color:#fff;text-decoration:none;padding:14px 19px;border-radius:40px;font-weight:bold;box-shadow:0 5px 20px #0003;z-index:5}
+#editToggle{position:fixed;left:15px;bottom:16px;z-index:8;background:#28221b;color:white;border:1px solid #b88a43;padding:12px 15px;border-radius:7px;cursor:pointer}
+#editor{display:none;position:fixed;inset:0;background:#0009;z-index:10;overflow:auto;padding:20px}
+.panel{max-width:650px;margin:20px auto;background:white;border-radius:12px;padding:24px;color:#241d15}.panel h2{margin-top:0}.field{margin:15px 0}.field label{display:block;font-weight:bold;font-size:14px;margin-bottom:6px}.field input,.field textarea{width:100%;padding:11px;border:1px solid #d8cbb9;border-radius:6px;font:inherit}.field textarea{min-height:75px}.panel-actions{display:flex;flex-wrap:wrap;gap:8px}.hint{font-size:13px;color:#75695b;line-height:1.5}.close{float:right;background:#eee;border:0;padding:8px 12px;border-radius:5px;cursor:pointer}
+@media(max-width:800px){nav{display:none}.hero{min-height:620px}.features{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr}.about{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){section{padding:58px 6%}.features{padding:0 5%;gap:9px}.feature{padding:17px 8px}.gallery img{height:145px}.hero{height:83vh}.brand{font-size:18px}}
+</style>
+</head>
+<body>
+<header><div class="brand" id="brand">GOLDEN <span>SAND</span> SAFARI</div><nav><a href="#home">Home</a><a href="#packages">Packages</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav></header>
+<main>
+<div class="hero" id="home"><div class="hero-content"><div class="eyebrow">Discover the magic of the desert</div><h1 id="heroTitle">Dubai Desert Safari Adventure</h1><p id="heroText">Feel the thrill of golden dunes, enjoy a beautiful desert sunset, ride a camel and make memories under the Arabian sky.</p><a class="btn waLink" href="https://wa.me/971500000000">Book on WhatsApp</a><a class="btn outline" href="#packages">Explore Packages</a></div></div>
+<div class="features"><div class="feature"><span>🚙</span><b>Dune Bashing</b><small>Desert adventure</small></div><div class="feature"><span>🐪</span><b>Camel Ride</b><small>Arabian experience</small></div><div class="feature"><span>🌅</span><b>Sunset Views</b><small>Golden memories</small></div><div class="feature"><span>🍽️</span><b>BBQ Dinner</b><small>Evening entertainment</small></div></div>
+<section id="packages"><div class="section-head"><div class="eyebrow">Choose your experience</div><h2>Desert Safari Packages</h2><p>Pick the safari experience that suits you. Contact us on WhatsApp for booking and details.</p></div><div class="cards">
+<article class="card"><img id="pkgImg1" src="https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?auto=format&fit=crop&w=900&q=80" alt="Desert safari"><div class="card-body"><h3 id="pkgTitle1">Evening Desert Safari</h3><p id="pkgDesc1">Dune bashing, sunset photo stop, camel ride and evening camp experience.</p><div class="price" id="pkgPrice1">AED 99 <small>/ person</small></div><a class="btn waLink" href="https://wa.me/971500000000">Book Now</a></div></article>
+<article class="card"><img id="pkgImg2" src="https://images.unsplash.com/photo-1512632578888-169bbbc64f33?auto=format&fit=crop&w=900&q=80" alt="Desert camp"><div class="card-body"><h3 id="pkgTitle2">Premium Safari</h3><p id="pkgDesc2">Enjoy a special desert evening with camp activities and dinner.</p><div class="price" id="pkgPrice2">AED 149 <small>/ person</small></div><a class="btn waLink" href="https://wa.me/971500000000">Book Now</a></div></article>
+<article class="card"><img id="pkgImg3" src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=80" alt="Desert dunes"><div class="card-body"><h3 id="pkgTitle3">Private Desert Safari</h3><p id="pkgDesc3">A private desert trip for families, couples or small groups.</p><div class="price" id="pkgPrice3">Contact Us <small>for price</small></div><a class="btn waLink" href="https://wa.me/971500000000">Book Now</a></div></article>
+</div></section>
+<section class="about" id="about"><img id="aboutImg" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1100&q=80" alt="Desert landscape"><div><div class="eyebrow">Welcome to Golden Sand Safari</div><h2 id="aboutTitle">Your desert adventure starts here</h2><p id="aboutText">We help you enjoy the beauty and excitement of Dubai's desert. From thrilling dune drives to peaceful sunset moments, our goal is to make your safari memorable.</p><a class="btn waLink" href="https://wa.me/971500000000">Contact Us</a></div></section>
+<section id="gallery"><div class="section-head"><div class="eyebrow">Desert moments</div><h2>Our Safari Gallery</h2><p>Replace these sample photos with your own safari pictures whenever you like.</p></div><div class="gallery"><img id="gal1" src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=700&q=80" alt="Desert"><img id="gal2" src="https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?auto=format&fit=crop&w=700&q=80" alt="Sand dunes"><img id="gal3" src="https://images.unsplash.com/photo-1512632578888-169bbbc64f33?auto=format&fit=crop&w=700&q=80" alt="Desert camp"></div></section>
+<section class="contact" id="contact"><div class="eyebrow">Ready for an adventure?</div><h2 id="contactTitle">Book Your Desert Safari</h2><p id="contactText">Message us on WhatsApp for bookings, prices and information.</p><a class="btn waLink" href="https://wa.me/971500000000">Chat on WhatsApp</a></section>
+</main><footer>© <span id="year"></span> Golden Sand Safari. All rights reserved.</footer>
+<a class="whatsapp waLink" href="https://wa.me/971500000000" aria-label="WhatsApp">☏ WhatsApp</a>
+<button id="editToggle" onclick="openEditor()">✏️ Edit Website</button>
+<div id="editor"><div class="panel"><button class="close" onclick="closeEditor()">Close ✕</button><h2>✏️ Edit Your Website</h2><p class="hint">Yahan se apna WhatsApp number, text, prices aur photos badal sakte hain. Number country code ke sath likhein, misal: 971501234567 (plus ya spaces ke baghair).</p>
+<div class="field"><label>WhatsApp number</label><input id="ePhone" placeholder="971501234567"></div>
+<div class="field"><label>Website heading</label><input id="eHeroTitle"></div><div class="field"><label>Heading ke neeche text</label><textarea id="eHeroText"></textarea></div>
+<div class="field"><label>About heading</label><input id="eAboutTitle"></div><div class="field"><label>About text</label><textarea id="eAboutText"></textarea></div>
+<div class="field"><label>Package 1 name / price / details</label><input id="eT1" placeholder="Package name"><input id="eP1" placeholder="Price e.g. AED 99"><textarea id="eD1" placeholder="Details"></textarea><label>Package 1 photo</label><input type="file" id="eI1" accept="image/*"></div>
+<div class="field"><label>Package 2 name / price / details</label><input id="eT2"><input id="eP2"><textarea id="eD2"></textarea><label>Package 2 photo</label><input type="file" id="eI2" accept="image/*"></div>
+<div class="field"><label>Package 3 name / price / details</label><input id="eT3"><input id="eP3"><textarea id="eD3"></textarea><label>Package 3 photo</label><input type="file" id="eI3" accept="image/*"></div>
+<div class="field"><label>About photo</label><input type="file" id="eAboutImg" accept="image/*"></div>
+<div class="field"><label>Gallery photo 1</label><input type="file" id="eG1" accept="image/*"></div><div class="field"><label>Gallery photo 2</label><input type="file" id="eG2" accept="image/*"></div><div class="field"><label>Gallery photo 3</label><input type="file" id="eG3" accept="image/*"></div>
+<div class="panel-actions"><button class="btn" onclick="saveEdits()">Save Changes</button><button class="btn" onclick="downloadSite()">Download Updated Website</button><button class="btn outline" style="color:#241d15;border-color:#aaa" onclick="resetEdits()">Reset</button></div>
+<p class="hint">Important: Save Changes aapke isi browser mein changes rakhta hai. Website ko online update karne ke liye "Download Updated Website" dabayein aur nayi HTML file hosting par upload karein. Photos file mein shamil ho jayengi.</p>
+</div></div>
+<script>
+const defaults={phone:"971500000000",heroTitle:"Dubai Desert Safari Adventure",heroText:"Feel the thrill of golden dunes, enjoy a beautiful desert sunset, ride a camel and make memories under the Arabian sky.",aboutTitle:"Your desert adventure starts here",aboutText:"We help you enjoy the beauty and excitement of Dubai's desert. From thrilling dune drives to peaceful sunset moments, our goal is to make your safari memorable.",t1:"Evening Desert Safari",p1:"AED 99",d1:"Dune bashing, sunset photo stop, camel ride and evening camp experience.",t2:"Premium Safari",p2:"AED 149",d2:"Enjoy a special desert evening with camp activities and dinner.",t3:"Private Desert Safari",p3:"Contact Us",d3:"A private desert trip for families, couples or small groups."};
+const $=id=>document.getElementById(id);
+let state={...defaults};
+function apply(){ $('heroTitle').textContent=state.heroTitle;$('heroText').textContent=state.heroText;$('aboutTitle').textContent=state.aboutTitle;$('aboutText').textContent=state.aboutText;
+[1,2,3].forEach(n=>{$('pkgTitle'+n).textContent=state['t'+n];$('pkgPrice'+n).innerHTML=state['p'+n]+' <small>/ person</small>';$('pkgDesc'+n).textContent=state['d'+n]});
+document.querySelectorAll('.waLink').forEach(a=>a.href='https://wa.me/'+state.phone.replace(/\D/g,''));}
+function openEditor(){ $('ePhone').value=state.phone;$('eHeroTitle').value=state.heroTitle;$('eHeroText').value=state.heroText;$('eAboutTitle').value=state.aboutTitle;$('eAboutText').value=state.aboutText;[1,2,3].forEach(n=>{$('eT'+n).value=state['t'+n];$('eP'+n).value=state['p'+n];$('eD'+n).value=state['d'+n]});$('editor').style.display='block'}
+function closeEditor(){ $('editor').style.display='none'}
+function readImage(id,target){return new Promise(resolve=>{let f=$(id).files[0];if(!f)return resolve(null);let r=new FileReader();r.onload=()=>resolve(r.result);r.readAsDataURL(f)})}
+async function saveEdits(){state.phone=$('ePhone').value||defaults.phone;state.heroTitle=$('eHeroTitle').value;state.heroText=$('eHeroText').value;state.aboutTitle=$('eAboutTitle').value;state.aboutText=$('eAboutText').value;[1,2,3].forEach(n=>{state['t'+n]=$('eT'+n).value;state['p'+n]=$('eP'+n).value;state['d'+n]=$('eD'+n).value});
+for(let [input,target] of [['eI1','pkgImg1'],['eI2','pkgImg2'],['eI3','pkgImg3'],['eAboutImg','aboutImg'],['eG1','gal1'],['eG2','gal2'],['eG3','gal3']]){let data=await readImage(input,target);if(data){$(target).src=data;state[target]=data}}
+localStorage.setItem('goldenSandSafari',JSON.stringify(state));apply();alert('Changes saved on this device. Updated file ke liye Download Updated Website dabayein.')}
+function downloadSite(){let clone=document.documentElement.cloneNode(true);let s=clone.querySelector('script');let payload=JSON.stringify(state).replace(/</g,'\\u003c');s.textContent=s.textContent.replace('const defaults=',`const savedFromFile=${payload};\nconst defaults=`).replace('let state={...defaults};','let state={...defaults,...savedFromFile};');[...clone.querySelectorAll('img')].forEach(img=>{if(state[img.id])img.src=state[img.id]});let blob=new Blob(['<!DOCTYPE html>\n'+clone.outerHTML],{type:'text/html'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='golden_sand_safari_website_updated.html';a.click();URL.revokeObjectURL(a.href)}
+function resetEdits(){if(confirm('Reset all edits to original sample content?')){localStorage.removeItem('goldenSandSafari');location.reload()}}
+$('year').textContent=new Date().getFullYear();
+try{let saved=localStorage.getItem('goldenSandSafari');if(saved){state={...defaults,...JSON.parse(saved)};[ 'pkgImg1','pkgImg2','pkgImg3','aboutImg','gal1','gal2','gal3'].forEach(id=>{if(state[id])$(id).src=state[id]});apply()}}catch(e){}
+</script></body></html>
